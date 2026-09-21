@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# OS
+.DS_Store
+
+# Tableau temporary files
+*.tmp
+
+# Logs
+*.log
+
+# Large/generated files
+outputs/*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Large source/database files
+data/raw/
+database/*.db
+
+# Large processed datasets
+data/processed/ecommerce_purchases.csv
+data/processed/ecommerce_cleaned.csv
+data/processed/tableau_master.csv
