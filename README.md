@@ -1,3 +1,21 @@
+
+## Dashboard Previews
+
+### 1. Executive Sales Overview
+
+![Executive Sales Overview](screenshots/dashboard_1_executive_sales.png)
+
+### 2. Customer Intelligence Dashboard
+
+![Customer Intelligence](screenshots/dashboard_2_customer_intelligence.png)
+
+### 3. Product & Sales Analysis
+
+![Product and Sales Analysis](screenshots/dashboard_3_product_sales.png)
+
+
+
+
 # E-Commerce Customer Intelligence & Sales Analytics
 
 An end-to-end data analytics project that transforms raw e-commerce transaction data into actionable business insights using Python, SQL, and Tableau.
@@ -257,5 +275,7 @@ Then run:
 
 ```bash
 git status --short
+
+
 
 
